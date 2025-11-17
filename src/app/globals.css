@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100;
+}
+
+a {
+  @apply text-primary-300 underline decoration-primary-300/60 decoration-2 underline-offset-4 transition hover:decoration-primary-200;
+}
+
+.glass-panel {
+  @apply rounded-2xl border border-white/10 bg-white/5 shadow-xl shadow-primary-950/30 backdrop-blur;
+}
